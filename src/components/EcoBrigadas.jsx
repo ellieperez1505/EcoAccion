@@ -37,48 +37,31 @@ export default function EcoBrigadas() {
           </p>
         </div>
 
-        {/* Banner Ilustrado de las Eco-Brigadas */}
-        <div className="section-art-banner banner-brigades-art">
-          <svg viewBox="0 0 960 150" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="brigBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#ccfbf1" />
-                <stop offset="50%" stopColor="#dcfce7" />
-                <stop offset="100%" stopColor="#fef9c3" />
-              </linearGradient>
-            </defs>
-            <rect width="960" height="150" rx="12" fill="url(#brigBannerGrad)" />
-
-            <g transform="translate(60, 20)">
-              <rect width="260" height="110" rx="10" fill="#ffffff" stroke="#14b8a6" strokeWidth="2" opacity="0.95" />
-              <text x="40" y="55" fontSize="28">🛡️</text>
-              <text x="80" y="42" fontSize="12" fontWeight="bold" fill="#0f766e">GUARDIANES DE ISLAS</text>
-              <text x="80" y="62" fontSize="10" fill="#1e523f">Vigilan kiosco y graderías</text>
-              <text x="80" y="80" fontSize="10" fill="#1e523f">Orientación en recreos</text>
-              <rect x="80" y="88" width="110" height="14" rx="3" fill="#ccfbf1" />
-              <text x="135" y="99" fontSize="9" fontWeight="bold" fill="#0d9488" textAnchor="middle">Puntos Clave</text>
-            </g>
-
-            <g transform="translate(350, 20)">
-              <rect width="260" height="110" rx="10" fill="#ffffff" stroke="#22c55e" strokeWidth="2" opacity="0.95" />
-              <text x="40" y="55" fontSize="28">🛠️</text>
-              <text x="80" y="42" fontSize="12" fontWeight="bold" fill="#15803d">MAESTROS CREADORES</text>
-              <text x="80" y="62" fontSize="10" fill="#1e523f">Cortan botellas y arman</text>
-              <text x="80" y="80" fontSize="10" fill="#1e523f">Macetas, libretas y cajas</text>
-              <rect x="80" y="88" width="110" height="14" rx="3" fill="#dcfce7" />
-              <text x="135" y="99" fontSize="9" fontWeight="bold" fill="#15803d" textAnchor="middle">Taller de Reciclaje</text>
-            </g>
-
-            <g transform="translate(640, 20)">
-              <rect width="260" height="110" rx="10" fill="#ffffff" stroke="#ca8a04" strokeWidth="2" opacity="0.95" />
-              <text x="40" y="55" fontSize="28">🍂</text>
-              <text x="80" y="42" fontSize="12" fontWeight="bold" fill="#854d0e">MAESTROS COMPOST</text>
-              <text x="80" y="62" fontSize="10" fill="#1e523f">Controlan servilletas y frutas</text>
-              <text x="80" y="80" fontSize="10" fill="#1e523f">Riegan huerto vertical</text>
-              <rect x="80" y="88" width="110" height="14" rx="3" fill="#fef9c3" />
-              <text x="135" y="99" fontSize="9" fontWeight="bold" fill="#ca8a04" textAnchor="middle">Suelo & Compostera</text>
-            </g>
-          </svg>
+        {/* Banner real de las Eco-Brigadas */}
+        <div className="section-art-banner banner-brigades-art real-photo-banner real-photo-banner-tall">
+          <img
+            src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1200&q=80"
+            alt="Voluntarios y brigadas ambientales trabajando en equipo"
+            className="real-banner-img"
+            loading="lazy"
+          />
+          <div className="real-banner-overlay real-banner-cards-row">
+            <div className="banner-glass-step">
+              <span className="banner-step-title">🛡️ Guardianes de Islas</span>
+              <span className="banner-step-desc">Vigilan kiosco y orientan en recreos</span>
+              <span className="banner-step-tag">Puntos Clave</span>
+            </div>
+            <div className="banner-glass-step">
+              <span className="banner-step-title">🛠️ Maestros Creadores</span>
+              <span className="banner-step-desc">Elaboran macetas, libretas y cajas</span>
+              <span className="banner-step-tag">Taller de Reciclaje</span>
+            </div>
+            <div className="banner-glass-step">
+              <span className="banner-step-title">🍂 Maestros Compost</span>
+              <span className="banner-step-desc">Controlan abono y riegan el huerto</span>
+              <span className="banner-step-tag">Suelo & Compostera</span>
+            </div>
+          </div>
         </div>
 
         {/* Brigades Cards Grid */}

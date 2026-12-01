@@ -41,30 +41,25 @@ export default function CalculadoraImpacto() {
           </p>
         </div>
 
-        {/* Banner Ilustrado de Métricas Ecológicas */}
-        <div className="section-art-banner banner-calc-metrics">
-          <svg viewBox="0 0 960 140" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="calcBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#fef9c3" />
-                <stop offset="50%" stopColor="#ccfbf1" />
-                <stop offset="100%" stopColor="#dcfce7" />
-              </linearGradient>
-            </defs>
-            <rect width="960" height="140" rx="12" fill="url(#calcBannerGrad)" />
-            <g transform="translate(60, 20)">
-              <circle cx="50" cy="50" r="38" fill="#ffffff" stroke="#14b8a6" strokeWidth="2" />
-              <text x="50" y="60" fontSize="32" textAnchor="middle">🌍</text>
-              <text x="110" y="42" fontSize="16" fontWeight="800" fill="#0f766e">Impacto Directo en el Patio Escolar</text>
-              <text x="110" y="66" fontSize="12" fill="#1e523f">Cada estudiante cuenta: al separar botellas y servilletas, el suelo deja de degradarse por microplásticos y lixiviados.</text>
-            </g>
-            <g transform="translate(730, 25)">
-              <rect width="180" height="90" rx="8" fill="#ffffff" stroke="#ca8a04" strokeWidth="2" />
-              <text x="90" y="32" fontSize="12" fontWeight="bold" fill="#ca8a04" textAnchor="middle">✨ META ANUAL</text>
-              <text x="90" y="58" fontSize="20" fontWeight="800" fill="#0d9488" textAnchor="middle">{(metrics.botellas * 12).toLocaleString()} PET</text>
-              <text x="90" y="78" fontSize="10" fill="#1e523f" textAnchor="middle">Salvadas del suelo escolar</text>
-            </g>
-          </svg>
+        {/* Banner real de Métricas Ecológicas */}
+        <div className="section-art-banner banner-calc-metrics real-photo-banner">
+          <img
+            src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=80"
+            alt="Bosque verde y conservación ambiental"
+            className="real-banner-img"
+            loading="lazy"
+          />
+          <div className="real-banner-overlay real-banner-split">
+            <div className="calc-banner-copy">
+              <h4>🌍 Impacto Directo en el Patio Escolar</h4>
+              <p>Cada estudiante cuenta: al separar botellas y servilletas, el suelo deja de degradarse por microplásticos y lixiviados.</p>
+            </div>
+            <div className="calc-banner-goal">
+              <span className="goal-tag">✨ META ANUAL</span>
+              <strong className="goal-num">{(metrics.botellas * 12).toLocaleString()} PET</strong>
+              <span className="goal-sub">Salvadas del suelo escolar</span>
+            </div>
+          </div>
         </div>
 
         <div className="calc-container">

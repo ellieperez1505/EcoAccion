@@ -69,67 +69,36 @@ export default function ComposteraLab() {
           </p>
         </div>
 
-        {/* Banner Ilustrado del Ciclo del Compost */}
-        <div className="section-art-banner banner-compost-diagram">
-          <svg viewBox="0 0 960 170" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="compostDiagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#fefce8" />
-                <stop offset="50%" stopColor="#dcfce7" />
-                <stop offset="100%" stopColor="#ccfbf1" />
-              </linearGradient>
-            </defs>
-            <rect width="960" height="170" rx="12" fill="url(#compostDiagGrad)" />
-
-            <g transform="translate(50, 20)">
-              <rect width="180" height="130" rx="10" fill="#ffffff" stroke="#ca8a04" strokeWidth="2" opacity="0.95" />
-              <text x="90" y="38" fontSize="24" textAnchor="middle">📄+🍎</text>
-              <text x="90" y="65" fontSize="12" fontWeight="bold" fill="#854d0e" textAnchor="middle">1. RECOLECCIÓN</text>
-              <text x="90" y="85" fontSize="10" fill="#1e523f" textAnchor="middle">Servilletas usadas +</text>
-              <text x="90" y="100" fontSize="10" fill="#1e523f" textAnchor="middle">Cáscaras de lonchera</text>
-              <rect x="25" y="108" width="130" height="14" rx="4" fill="#fef9c3" />
-              <text x="90" y="119" fontSize="9" fontWeight="bold" fill="#ca8a04" textAnchor="middle">Tacho Marrón</text>
-            </g>
-
-            <path d="M245 85 L285 85" stroke="#ca8a04" strokeWidth="3" strokeDasharray="6,4" />
-            <polygon points="285,80 295,85 285,90" fill="#ca8a04" />
-
-            <g transform="translate(300, 20)">
-              <rect width="180" height="130" rx="10" fill="#ffffff" stroke="#16a34a" strokeWidth="2" opacity="0.95" />
-              <text x="90" y="38" fontSize="24" textAnchor="middle">✂️+⚖️</text>
-              <text x="90" y="65" fontSize="12" fontWeight="bold" fill="#15803d" textAnchor="middle">2. TRITURADO & BALANCE</text>
-              <text x="90" y="85" fontSize="10" fill="#1e523f" textAnchor="middle">Triturar servilletas</text>
-              <text x="90" y="100" fontSize="10" fill="#1e523f" textAnchor="middle">Regla 2 C : 1 N</text>
-              <rect x="25" y="108" width="130" height="14" rx="4" fill="#dcfce7" />
-              <text x="90" y="119" fontSize="9" fontWeight="bold" fill="#16a34a" textAnchor="middle">60% Papel / 40% Fruta</text>
-            </g>
-
-            <path d="M495 85 L535 85" stroke="#16a34a" strokeWidth="3" strokeDasharray="6,4" />
-            <polygon points="535,80 545,85 535,90" fill="#16a34a" />
-
-            <g transform="translate(550, 20)">
-              <rect width="180" height="130" rx="10" fill="#ffffff" stroke="#0d9488" strokeWidth="2" opacity="0.95" />
-              <text x="90" y="38" fontSize="24" textAnchor="middle">🪱+💨</text>
-              <text x="90" y="65" fontSize="12" fontWeight="bold" fill="#0f766e" textAnchor="middle">3. BIODESCOMPOSICIÓN</text>
-              <text x="90" y="85" fontSize="10" fill="#1e523f" textAnchor="middle">Lombrices & bacterias</text>
-              <text x="90" y="100" fontSize="10" fill="#1e523f" textAnchor="middle">Oxigenación sin olores</text>
-              <rect x="25" y="108" width="130" height="14" rx="4" fill="#ccfbf1" />
-              <text x="90" y="119" fontSize="9" fontWeight="bold" fill="#0d9488" textAnchor="middle">6 a 8 semanas</text>
-            </g>
-
-            <path d="M745 85 L785 85" stroke="#0d9488" strokeWidth="3" strokeDasharray="6,4" />
-            <polygon points="785,80 795,85 785,90" fill="#0d9488" />
-
-            <g transform="translate(800, 20)">
-              <rect width="130" height="130" rx="10" fill="#ffffff" stroke="#22c55e" strokeWidth="2" opacity="0.95" />
-              <text x="65" y="38" fontSize="24" textAnchor="middle">🌱</text>
-              <text x="65" y="65" fontSize="12" fontWeight="bold" fill="#15803d" textAnchor="middle">4. SUELO VIVO</text>
-              <text x="65" y="85" fontSize="10" fill="#1e523f" textAnchor="middle">Humus fértil</text>
-              <text x="65" y="100" fontSize="10" fill="#1e523f" textAnchor="middle">Nutre el patio</text>
-              <rect x="15" y="108" width="100" height="14" rx="4" fill="#dcfce7" />
-              <text x="65" y="119" fontSize="9" fontWeight="bold" fill="#15803d" textAnchor="middle">Regeneración</text>
-            </g>
-          </svg>
+        {/* Banner real del Ciclo del Compost */}
+        <div className="section-art-banner banner-compost-diagram real-photo-banner real-photo-banner-tall">
+          <img
+            src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1200&q=80"
+            alt="Tierra fértil y brotes naturales del compost escolar"
+            className="real-banner-img"
+            loading="lazy"
+          />
+          <div className="real-banner-overlay real-banner-cards-row">
+            <div className="banner-glass-step">
+              <span className="banner-step-title">📄 1. Recolección</span>
+              <span className="banner-step-desc">Servilletas + Cáscaras</span>
+              <span className="banner-step-tag">Tacho Marrón</span>
+            </div>
+            <div className="banner-glass-step">
+              <span className="banner-step-title">⚖️ 2. Balance C:N</span>
+              <span className="banner-step-desc">60% Papel / 40% Fruta</span>
+              <span className="banner-step-tag">Regla 2 C : 1 N</span>
+            </div>
+            <div className="banner-glass-step">
+              <span className="banner-step-title">🪱 3. Descomposición</span>
+              <span className="banner-step-desc">Oxigenación sin olores</span>
+              <span className="banner-step-tag">6 a 8 semanas</span>
+            </div>
+            <div className="banner-glass-step">
+              <span className="banner-step-title">🌱 4. Suelo Vivo</span>
+              <span className="banner-step-desc">Humus fértil nutritivo</span>
+              <span className="banner-step-tag">Regeneración</span>
+            </div>
+          </div>
         </div>
 
         <div className="compost-layout">
