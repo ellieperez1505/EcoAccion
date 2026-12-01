@@ -3,21 +3,28 @@
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
 
-  --color-primary: #15803d;
-  --color-primary-light: #22c55e;
-  --color-teal: #0d9488;
-  --color-teal-light: #14b8a6;
-  --color-teal-bg: #ccfbf1;
-  --color-yellow: #ca8a04;
-  --color-yellow-light: #facc15;
-  --color-yellow-bg: #fef9c3;
-  --color-earth: #854d0e;
-  --color-slate-dark: #0f172a;
-  --color-slate-mid: #334155;
-  --color-slate-light: #64748b;
-  --color-bg-base: #f8fafc;
-  --color-card-bg: #ffffff;
-  --color-border: #e2e8f0;
+  --color-evergreen: #1F3B2E;
+  --color-moss: #3C5A3A;
+  --color-leaf: #6B8E23;
+  --color-sage: #A3B18A;
+  --color-lime: #C7D5A6;
+  --color-beige: #DCD2B5;
+
+  --color-primary: #6B8E23;
+  --color-primary-light: #C7D5A6;
+  --color-teal: #6B8E23;
+  --color-teal-light: #A3B18A;
+  --color-teal-bg: rgba(60, 90, 58, 0.72);
+  --color-yellow: #C7D5A6;
+  --color-yellow-light: #DCD2B5;
+  --color-yellow-bg: rgba(60, 90, 58, 0.55);
+  --color-earth: #3C5A3A;
+  --color-slate-dark: #DCD2B5;
+  --color-slate-mid: #A3B18A;
+  --color-slate-light: #A3B18A;
+  --color-bg-base: #1F3B2E;
+  --color-card-bg: rgba(31, 59, 46, 0.85);
+  --color-border: rgba(163, 177, 138, 0.35);
 
   --radius-sm: 8px;
   --radius-md: 14px;

@@ -2,18 +2,25 @@
 
 export const BG_PRESETS = [
   {
+    id: 'parque_infantil',
+    name: '🌳 Parque Infantil & Árboles',
+    desc: 'Área recreativa rodeada de naturaleza',
+    url: 'https://images.unsplash.com/photo-1575783970733-1aaedde1db74?auto=format&fit=crop&w=1920&q=80',
+    thumb: 'https://images.unsplash.com/photo-1575783970733-1aaedde1db74?auto=format&fit=crop&w=120&q=60'
+  },
+  {
+    id: 'parque_arboles',
+    name: '🌿 Sendero de Árboles Verdes',
+    desc: 'Árboles frondosos y césped natural',
+    url: 'https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=1920&q=80',
+    thumb: 'https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=120&q=60'
+  },
+  {
     id: 'bosque',
     name: '🌲 Bosque Profundo',
     desc: 'Pinos oscuros y atmósfera natural',
     url: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1920&q=80',
     thumb: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=120&q=60'
-  },
-  {
-    id: 'selva',
-    name: '🍃 Follaje Esmeralda Oscuro',
-    desc: 'Hojas botánicas con sombras profundas',
-    url: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1920&q=80',
-    thumb: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=120&q=60'
   },
   {
     id: 'suelo',
