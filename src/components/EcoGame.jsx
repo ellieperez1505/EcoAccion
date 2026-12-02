@@ -22,7 +22,7 @@ export default function EcoGame({ isOpen, onClose }) {
         x: Math.random() * canvas.width,
         y: Math.random() * -canvas.height,
         size: Math.random() * 8 + 4,
-        color: ['#22c55e', '#facc15', '#14b8a6', '#f43f5e', '#38bdf8'][Math.floor(Math.random() * 5)],
+        color: ['#FFFFFF', '#E9F5DB', '#CFE1B9', '#B5C99A', '#97A97C'][Math.floor(Math.random() * 5)],
         speedY: Math.random() * 3 + 2,
         speedX: (Math.random() - 0.5) * 2,
         rotation: Math.random() * 360

@@ -10,6 +10,7 @@ import Footer from './components/Footer';
 import PasosModal from './components/PasosModal';
 import EcoGame from './components/EcoGame';
 import FloatingParticles from './components/FloatingParticles';
+import CursorSparkles from './components/CursorSparkles';
 import BackgroundSwitcher from './components/BackgroundSwitcher';
 import { BG_PRESETS } from './data/ecoData';
 import './App.css';
@@ -46,6 +47,9 @@ export default function App() {
 
       {/* Organic floating eco-particles */}
       <FloatingParticles />
+
+      {/* Interactive pointer star/sparkle trail */}
+      <CursorSparkles />
 
       {/* Main navigation */}
       <Navbar onOpenGame={() => setIsGameOpen(true)} />
