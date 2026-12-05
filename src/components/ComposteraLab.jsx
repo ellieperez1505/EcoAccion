@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { playSuccess } from '../utils/audio';
+import compostajeImg from '../assets/compostaje.jpg';
 
 export default function ComposteraLab() {
   const [valPapel, setValPapel] = useState(60);
@@ -72,8 +73,8 @@ export default function ComposteraLab() {
         {/* Banner real del Ciclo del Compost */}
         <div className="section-art-banner banner-compost-diagram real-photo-banner real-photo-banner-tall">
           <img
-            src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1200&q=80"
-            alt="Tierra fértil y brotes naturales del compost escolar"
+            src={compostajeImg}
+            alt="Compostera escolar con residuos orgánicos y guía de separación"
             className="real-banner-img"
             loading="lazy"
           />

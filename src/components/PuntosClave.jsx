@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { TACHOS_INFO } from '../data/ecoData';
 import { playPop, playSuccess } from '../utils/audio';
+import tachoMarronImg from '../assets/tacho-marron.jpg';
 
 export default function PuntosClave() {
   const [selectedTacho, setSelectedTacho] = useState(null);
@@ -109,8 +110,8 @@ export default function PuntosClave() {
                 )}
                 {tacho.id === 'marron' && (
                   <img
-                    src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=480&q=80"
-                    alt="Residuos orgánicos y restos vegetales"
+                    src={tachoMarronImg}
+                    alt="Residuos orgánicos y restos vegetales para compostaje"
                     className="real-card-img"
                     loading="lazy"
                   />

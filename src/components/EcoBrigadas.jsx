@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { playPop, playCelebration } from '../utils/audio';
+import tallerCompostajeImg from '../assets/taller-compostaje.jpg';
 
 export default function EcoBrigadas() {
   const [checklist, setChecklist] = useState([
@@ -40,8 +41,8 @@ export default function EcoBrigadas() {
         {/* Banner real de las Eco-Brigadas */}
         <div className="section-art-banner banner-brigades-art real-photo-banner real-photo-banner-tall">
           <img
-            src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1200&q=80"
-            alt="Voluntarios y brigadas ambientales trabajando en equipo"
+            src={tallerCompostajeImg}
+            alt="Taller escolar de compostaje y reciclaje en equipo"
             className="real-banner-img"
             loading="lazy"
           />

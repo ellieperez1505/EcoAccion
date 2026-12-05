@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { ACCIONES } from '../data/ecoData';
 import { playPop, playSuccess } from '../utils/audio';
+import sueloCompostImg from '../assets/suelo-compost.jpg';
+import papelMacheImg from '../assets/papel-mache.jpg';
 
 export default function AccionesReciclaje({ onSelectAccion }) {
   const [activeCategory, setActiveCategory] = useState('todos');
@@ -135,7 +137,7 @@ export default function AccionesReciclaje({ onSelectAccion }) {
                 )}
                 {act.id === 'compost_papel' && (
                   <img
-                    src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=480&q=80"
+                    src={sueloCompostImg}
                     alt="Compost de papel y materia orgánica"
                     className="real-card-img"
                     loading="lazy"
@@ -143,8 +145,8 @@ export default function AccionesReciclaje({ onSelectAccion }) {
                 )}
                 {act.id === 'papel_mache' && (
                   <img
-                    src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=480&q=80"
-                    alt="Creación con papel maché"
+                    src={papelMacheImg}
+                    alt="Creación con papel maché usando periódicos y revistas"
                     className="real-card-img"
                     loading="lazy"
                   />

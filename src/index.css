@@ -3,24 +3,24 @@
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
 
-  /* Paleta Verde Salvia / Oliva Suave */
-  --color-olive-dark: #718355;
-  --color-moss-mid: #87986A;
-  --color-sage: #97A97C;
-  --color-pastel: #B5C99A;
-  --color-light: #CFE1B9;
-  --color-mint: #E9F5DB;
+  /* Paleta Verde Bosque / Mindaro */
+  --color-olive-dark: #142C14;
+  --color-moss-mid: #2D5128;
+  --color-sage: #537B2F;
+  --color-pastel: #8DA750;
+  --color-light: #E4EB9C;
+  --color-mint: #E4EB9C;
   --color-white: #FFFFFF;
 
-  --color-primary: #87986A;
-  --color-primary-hover: #97A97C;
-  --color-primary-light: #CFE1B9;
-  --color-bg-base: #718355;
-  --color-card-bg: rgba(113, 131, 85, 0.9);
-  --color-card-secondary: rgba(135, 152, 106, 0.88);
-  --color-border: rgba(151, 169, 124, 0.65);
-  --color-border-accent: rgba(181, 201, 154, 0.65);
-  --color-divider: rgba(233, 245, 219, 0.25);
+  --color-primary: #2D5128;
+  --color-primary-hover: #537B2F;
+  --color-primary-light: #E4EB9C;
+  --color-bg-base: #142C14;
+  --color-card-bg: rgba(20, 44, 20, 0.88);
+  --color-card-secondary: rgba(45, 81, 40, 0.88);
+  --color-border: rgba(83, 123, 47, 0.65);
+  --color-border-accent: rgba(141, 167, 80, 0.65);
+  --color-divider: rgba(228, 235, 156, 0.25);
 
   --text-shadow-base: 0 1px 3px rgba(0, 0, 0, 0.25);
   --text-shadow-strong: 0 2px 12px rgba(0, 0, 0, 0.38);
