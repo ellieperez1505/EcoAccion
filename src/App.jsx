@@ -31,13 +31,10 @@ export default function App() {
 
   return (
     <div className="eco-app">
-      {/* Royalty-free Photography Background Wallpaper */}
+      {/* Local Park Photography Background Wallpaper */}
       <div
         className="app-background-wallpaper"
-        style={{
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1575783970733-1aaedde1db74?auto=format&fit=crop&w=1920&q=80')"
-        }}
+        style={{ backgroundImage: "url('/parque.jpg')" }}
         aria-hidden="true"
       ></div>
 
