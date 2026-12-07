@@ -98,23 +98,9 @@
   inset: 0;
   z-index: 0;
   background-size: cover;
-  background-position: center center;
+  background-position: center;
+  background-attachment: fixed;
   background-repeat: no-repeat;
-  filter: brightness(0.72) saturate(0.92) contrast(1.04);
-  transition: background-image 0.6s ease-in-out;
-  pointer-events: none;
-}
-
-.app-background-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    180deg,
-    rgba(113, 131, 85, 0.72) 0%,
-    rgba(113, 131, 85, 0.78) 50%,
-    rgba(113, 131, 85, 0.86) 100%
-  );
   pointer-events: none;
 }
 
@@ -3016,136 +3002,6 @@
 }
 
 /* =========================================================
-   Selector Flotante de Fondos Libres de Derechos
-   ========================================================= */
-.bg-switcher-floating {
-  position: fixed;
-  bottom: 1.5rem;
-  right: 1.5rem;
-  z-index: 150;
-}
-
-.btn-bg-switcher-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 44px;
-  padding: 0.65rem 1.15rem;
-  background: #0D330E;
-  color: #E5D7C4;
-  border: 1.5px solid #CFBB99;
-  border-radius: 9999px;
-  font-weight: 800;
-  font-size: 0.86rem;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
-  transition: all 0.25s;
-}
-
-.btn-bg-switcher-toggle:hover {
-  background: #354024;
-  border-color: #E5D7C4;
-  box-shadow: 0 0 16px rgba(207, 187, 153, 0.35);
-  transform: translateY(-2px);
-}
-
-.bg-switcher-dropdown {
-  position: absolute;
-  bottom: calc(100% + 0.65rem);
-  right: 0;
-  width: 320px;
-  background: #0D330E;
-  border: 1.5px solid #889063;
-  border-radius: 16px;
-  padding: 1.25rem;
-  box-shadow: 0 20px 44px -8px rgba(0, 0, 0, 0.5);
-}
-
-.bg-switcher-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-bottom: 0.75rem;
-  font-size: 0.88rem;
-  color: #E5D7C4;
-}
-
-.btn-close-mini {
-  font-size: 0.95rem;
-  color: #CFBB99;
-  padding: 0.25rem 0.45rem;
-}
-
-.bg-switcher-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin-bottom: 0.75rem;
-}
-
-.bg-preset-btn {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.55rem 0.65rem;
-  border-radius: 12px;
-  background: #354024;
-  border: 1px solid #889063;
-  text-align: left;
-  transition: all 0.2s;
-  cursor: pointer;
-}
-
-.bg-preset-btn:hover {
-  background: #4C3D19;
-  border-color: #CFBB99;
-}
-
-.bg-preset-btn.active {
-  background: #4C3D19;
-  border-color: #E5D7C4;
-}
-
-.preset-thumb {
-  width: 48px;
-  height: 48px;
-  border-radius: 8px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-.preset-info {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.preset-name {
-  font-size: 0.88rem;
-  font-weight: 800;
-  color: #E5D7C4;
-}
-
-.preset-desc {
-  font-size: 0.72rem;
-  color: #CFBB99;
-}
-
-.preset-check {
-  font-weight: 900;
-  color: #CFBB99;
-  font-size: 1.1rem;
-}
-
-.bg-source-note {
-  display: block;
-  font-size: 0.72rem;
-  color: #CFBB99;
-  text-align: center;
-}
-
-/* =========================================================
    Responsive Design (Tablets y Móviles 360px - 430px)
    ========================================================= */
 @media (max-width: 1024px) {
@@ -3373,7 +3229,7 @@
 
   /* Footer centrado y ordenado en móvil */
   .footer {
-    padding: 2.5rem 0 5.25rem;
+    padding: 2.5rem 0 2.5rem;
   }
 
   .footer-content {
@@ -3429,16 +3285,6 @@
   .copyright {
     width: 100%;
   }
-
-  .bg-switcher-floating {
-    bottom: 1rem;
-    right: 1rem;
-  }
-
-  .bg-switcher-dropdown {
-    width: calc(100vw - 32px);
-    max-width: 320px;
-  }
 }
 
 @media (max-width: 430px) {
@@ -3489,8 +3335,6 @@
   .floating-particles-layer,
   .cursor-sparkles-layer,
   .app-background-wallpaper,
-  .app-background-overlay,
-  .bg-switcher-floating,
   .filter-search-container,
   .btn-paso-a-paso,
   .btn-open-diploma,

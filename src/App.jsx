@@ -11,14 +11,11 @@ import PasosModal from './components/PasosModal';
 import EcoGame from './components/EcoGame';
 import FloatingParticles from './components/FloatingParticles';
 import CursorSparkles from './components/CursorSparkles';
-import BackgroundSwitcher from './components/BackgroundSwitcher';
-import { BG_PRESETS } from './data/ecoData';
 import './App.css';
 
 export default function App() {
   const [selectedAccion, setSelectedAccion] = useState(null);
   const [isGameOpen, setIsGameOpen] = useState(false);
-  const [activeBg, setActiveBg] = useState(BG_PRESETS[0]);
 
   // Esc keyboard shortcut to close modals
   useEffect(() => {
@@ -35,15 +32,14 @@ export default function App() {
   return (
     <div className="eco-app">
       {/* Royalty-free Photography Background Wallpaper */}
-      <div 
+      <div
         className="app-background-wallpaper"
-        style={{ backgroundImage: `url(${activeBg.url})` }}
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1575783970733-1aaedde1db74?auto=format&fit=crop&w=1920&q=80')"
+        }}
         aria-hidden="true"
       ></div>
-      <div className="app-background-overlay" aria-hidden="true"></div>
-
-      {/* Floating interactive background switcher */}
-      <BackgroundSwitcher activeBg={activeBg} onSelectBg={setActiveBg} />
 
       {/* Organic floating eco-particles */}
       <FloatingParticles />
