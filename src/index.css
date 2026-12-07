@@ -15,7 +15,7 @@
   --color-primary: #889063;
   --color-primary-hover: #CFBB99;
   --color-primary-light: #E5D7C4;
-  --color-bg-base: #0D330E;
+  --color-bg-base: #718355;
   --color-card-bg: rgba(13, 51, 14, 0.92);
   --color-card-secondary: rgba(53, 64, 36, 0.92);
   --color-border: rgba(136, 144, 99, 0.6);
@@ -51,7 +51,7 @@ html {
 
 body {
   font-family: var(--font-body);
-  background-color: var(--color-pakistan-green);
+  background-color: var(--color-bg-base);
   color: var(--color-bone);
   text-shadow: var(--text-shadow-base);
   line-height: 1.6;
