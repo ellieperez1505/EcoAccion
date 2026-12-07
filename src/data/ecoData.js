@@ -2,6 +2,13 @@
 
 export const BG_PRESETS = [
   {
+    id: 'bosque',
+    name: '🌲 Bosque Profundo',
+    desc: 'Pinos oscuros y atmósfera natural',
+    url: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1920&q=80',
+    thumb: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=120&q=60'
+  },
+  {
     id: 'parque_infantil',
     name: '🌳 Parque Infantil & Árboles',
     desc: 'Área recreativa rodeada de naturaleza',
@@ -14,13 +21,6 @@ export const BG_PRESETS = [
     desc: 'Árboles frondosos y césped natural',
     url: 'https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=1920&q=80',
     thumb: 'https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=120&q=60'
-  },
-  {
-    id: 'bosque',
-    name: '🌲 Bosque Profundo',
-    desc: 'Pinos oscuros y atmósfera natural',
-    url: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1920&q=80',
-    thumb: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=120&q=60'
   },
   {
     id: 'suelo',
