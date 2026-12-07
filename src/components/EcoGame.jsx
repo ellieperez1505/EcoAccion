@@ -17,12 +17,12 @@ export default function EcoGame({ isOpen, onClose }) {
       const ctx = canvas.getContext('2d');
       canvas.width = canvas.offsetWidth;
       canvas.height = canvas.offsetHeight;
-      
+
       const particles = Array.from({ length: 60 }).map(() => ({
         x: Math.random() * canvas.width,
         y: Math.random() * -canvas.height,
         size: Math.random() * 8 + 4,
-        color: ['#FFFFFF', '#E9F5DB', '#CFE1B9', '#B5C99A', '#97A97C'][Math.floor(Math.random() * 5)],
+        color: ['#E5D7C4', '#CFBB99', '#889063', '#4C3D19', '#354024'][Math.floor(Math.random() * 5)],
         speedY: Math.random() * 3 + 2,
         speedX: (Math.random() - 0.5) * 2,
         rotation: Math.random() * 360
@@ -144,7 +144,7 @@ export default function EcoGame({ isOpen, onClose }) {
 
             {/* Bins targets */}
             <div className="game-bins-grid">
-              <button 
+              <button
                 className="game-bin-btn bin-green"
                 onClick={() => handleChoose('verde')}
                 disabled={!!feedback}
@@ -154,7 +154,7 @@ export default function EcoGame({ isOpen, onClose }) {
                 <span className="bin-desc">Plásticos PET & Papel Seco</span>
               </button>
 
-              <button 
+              <button
                 className="game-bin-btn bin-brown"
                 onClick={() => handleChoose('marron')}
                 disabled={!!feedback}
@@ -164,7 +164,7 @@ export default function EcoGame({ isOpen, onClose }) {
                 <span className="bin-desc">Servilletas, Fruta & Orgánico</span>
               </button>
 
-              <button 
+              <button
                 className="game-bin-btn bin-black"
                 onClick={() => handleChoose('negro')}
                 disabled={!!feedback}

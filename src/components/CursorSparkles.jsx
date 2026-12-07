@@ -36,7 +36,7 @@ export default function CursorSparkles() {
         dx: `${Math.round((Math.random() - 0.5) * 34)}px`,
         dy: `${Math.round(-12 - Math.random() * 22)}px`,
         rot: `${Math.round((Math.random() - 0.5) * 90)}deg`,
-        color: isAltColor ? '#E9F5DB' : '#FFFFFF',
+        color: isAltColor ? '#E5D7C4' : '#CFBB99',
         isStar: id % 3 !== 0
       };
 
